@@ -1,0 +1,8 @@
+cat > config/themes.json << 'EOF'
+{
+    "neon": "bold cyan",
+    "matrix": "green",
+    "dark": "white",
+    "light": "black"
+}
+EOF

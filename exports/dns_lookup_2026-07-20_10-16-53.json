@@ -1,0 +1,24 @@
+{
+    "A": [
+        "198.202.211.1"
+    ],
+    "AAAA": [
+        "2620:cb:2000::1"
+    ],
+    "MX": [
+        "30 aspmx3.googlemail.com.",
+        "30 aspmx4.googlemail.com.",
+        "20 alt2.aspmx.l.google.com.",
+        "20 alt1.aspmx.l.google.com.",
+        "30 aspmx5.googlemail.com.",
+        "10 aspmx.l.google.com.",
+        "30 aspmx2.googlemail.com."
+    ],
+    "NS": [
+        "matt.ns.cloudflare.com.",
+        "fiona.ns.cloudflare.com."
+    ],
+    "TXT": [
+        "\"v=spf1 ip4:208.93.52.132 ip4:208.93.52.94 include:_spf.google.com include:mail.zendesk.com ~all\""
+    ]
+}
