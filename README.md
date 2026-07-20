@@ -1,6 +1,8 @@
 # TECHX-NET v2.0
 
-Professional Network Diagnostics Toolkit built with Python.
+## Public Network Diagnostics Tool
+
+TECHX-NET is a public Python-based network diagnostics toolkit designed for security researchers, developers, and network administrators to analyze network information and perform basic diagnostics.
 
 ## Features
 
@@ -15,8 +17,6 @@ Professional Network Diagnostics Toolkit built with Python.
 - Configuration Manager
 - Report Generator
 - Theme Support
-- Auto Config Repair
-- Plugin System
 
 
 # Installation
