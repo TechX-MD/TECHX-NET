@@ -1,6 +1,6 @@
 # TECHX-NET v2.0
 
-Professional Network Diagnostics Toolkit.
+Professional Network Diagnostics Toolkit built with Python.
 
 ## Features
 
@@ -14,13 +14,17 @@ Professional Network Diagnostics Toolkit.
 - Logging System
 - Configuration Manager
 - Report Generator
+- Theme Support
+- Auto Config Repair
+- Plugin System
 
 
-## Installation (Termux)
+# Installation
+
+## Termux (Android)
+
+### 1. Install packages
 
 ```bash
-git clone YOUR_REPOSITORY
-cd TECHX-NET
-
-bash install.sh
+pkg install python git -y
 
