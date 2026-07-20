@@ -28,3 +28,11 @@ TECHX-NET is a public Python-based network diagnostics toolkit designed for secu
 ```bash
 pkg install python git -y
 
+git clone https://github.com/TechX-MD/TECHX-NET.git
+
+cd TECHX-NET
+
+bash install.sh
+
+python main.py
+
