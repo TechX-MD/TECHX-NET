@@ -1,0 +1,6 @@
+rich
+colorama
+requests
+dnspython
+python-whois
+GitPython
